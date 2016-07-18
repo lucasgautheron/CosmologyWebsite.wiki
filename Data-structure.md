@@ -1,0 +1,65 @@
+Storage : data/*.xml
+
+**event**
+* id (integer)
+* date (year, integer)
+* content id (integer)
+* hidden (optional, 1 or 0, default=0)
+* text
+
+events.xml 
+
+    <events>
+        <event id="1" date="1905" content-id="1" hidden="0">Albert Einstein publie sa théorie de la Relativité Restreinte qui décrit l'électrodynamique classique </event>
+    </events>
+
+**content**
+* id (integer)
+* ready (integer)
+* reviewed (integer)
+* title (string)
+* image (string)
+* text
+
+contents.xml
+
+    <contents>
+        <content id="5" ready="1" reviewed="0">
+            <title>Physique des particules</title>
+            <image>modele_standard.jpg</image>
+            <text>Le modèle standard...</text>
+        </content>
+    </contents>
+
+**ressource**
+* id (integer)
+* title (string)
+* linkwords
+* text
+
+ressources.xml
+
+    <ressources>    
+        <ressource id="2">
+            <title>Equation de Schrödinger</title>
+            <text>\begin{equation}...\end{equation}</text>
+            <linkwords>
+                <linkword>équation de Schrödinger</linkword>
+                <linkword>Schrödinger's equation</linkword>
+            </linkwords>
+        </ressource>
+    </ressources>
+
+**references**
+
+references.xml
+
+    <references>
+        <reference id="1" content-id="1">
+            <title>Quantum Field Theory in a Nutshell</title>
+            <author>A. Zee</author>
+            <text>Introduction à la théorie quantique des champs</text>
+            <date>2003</date>
+            <file>fichier.pdf</file>
+        </reference>
+    </references>
