@@ -28,6 +28,6 @@ Tags allowed in "text" fields :
 
     <note>Hidden popup text</note>
 
-Latex : 
+**LaTeX**
 * Inline: $$
 * Equation: \begin{equation} \end{equation}
