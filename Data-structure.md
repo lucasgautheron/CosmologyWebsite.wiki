@@ -37,10 +37,10 @@ contents.xml
                      </who>
                       <by name="Lucas Gautheron"></by>
                       <questions>
-                          <question>
-                              <question>What's the meaning of life ?</question>
-                              <answer>...</answer>
-                          </question>
+                          <question>What's the meaning of life ?</question>
+                          <answer>...</answer>
+                          <question>Another question</question>
+                          <answer>...</answer>
                       </questions>
               </interview>
             </interviews>
