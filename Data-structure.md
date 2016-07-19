@@ -28,6 +28,21 @@ contents.xml
             <title>Physique des particules</title>
             <image>modele_standard.jpg</image>
             <text>Le modèle standard...</text>
+            <interviews>
+                <interview>
+                    <who name="Martin White">
+                        <image></image>
+                        <title>University of Adelaide</title>
+                     </who>
+                      <by name="Lucas Gautheron"></by>
+                      <questions>
+                          <question>
+                              <question>What's the meaning of life ?</question>
+                              <answer>...</answer>
+                          </question>
+                      </questions>
+              </interview>
+            </interviews>
         </content>
     </contents>
 
