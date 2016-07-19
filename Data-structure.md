@@ -30,6 +30,7 @@ contents.xml
             <text>Le modèle standard...</text>
             <interviews>
                 <interview>
+                    <description>This should blow your mind</description>
                     <who name="Martin White">
                         <image></image>
                         <title>University of Adelaide</title>
