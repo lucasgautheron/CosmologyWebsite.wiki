@@ -44,6 +44,15 @@ contents.xml
                       </questions>
               </interview>
             </interviews>
+            <further-readings>
+                <further-reading id="1" content-id="1">
+                    <title>Quantum Field Theory in a Nutshell</title>
+                    <author>A. Zee</author>
+                    <text>Introduction à la théorie quantique des champs</text>
+                    <date>2003</date>
+                    <file>fichier.pdf</file>
+                    </further-reading>
+            </further-readings>
         </content>
     </contents>
 
@@ -55,27 +64,14 @@ contents.xml
 
 ressources.xml
 
-    <ressources>    
-        <ressource id="2">
+    <appendices>    
+        <appendix id="2">
             <title>Equation de Schrödinger</title>
             <text>\begin{equation}...\end{equation}</text>
             <linkwords>
                 <linkword>équation de Schrödinger</linkword>
                 <linkword>Schrödinger's equation</linkword>
             </linkwords>
-        </ressource>
-    </ressources>
+        </appendix>
+    </appendices>
 
-**references**
-
-references.xml
-
-    <references>
-        <reference id="1" content-id="1">
-            <title>Quantum Field Theory in a Nutshell</title>
-            <author>A. Zee</author>
-            <text>Introduction à la théorie quantique des champs</text>
-            <date>2003</date>
-            <file>fichier.pdf</file>
-        </reference>
-    </references>
