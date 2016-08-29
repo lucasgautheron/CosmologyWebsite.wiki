@@ -28,6 +28,10 @@ Tags allowed in "text" fields :
 
     <note>Hidden popup text</note>
 
+**References**
+
+    <ref doi="DOI" />
+
 **LaTeX**
 * Inline: $$
 * Equation: \begin{equation} \end{equation}
