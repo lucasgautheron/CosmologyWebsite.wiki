@@ -10,7 +10,7 @@ Storage : data/*.xml
 events.xml 
 
     <events>
-        <event id="1" date="1905" content-id="1" hidden="0">Albert Einstein publie sa théorie de la Relativité Restreinte qui décrit l'électrodynamique classique </event>
+        <event id="1" date="1905" content-id="particle-physics" hidden="0">Albert Einstein publie sa théorie de la Relativité Restreinte qui décrit l'électrodynamique classique </event>
     </events>
 
 **content**
@@ -24,7 +24,7 @@ events.xml
 contents.xml
 
     <contents>
-        <content id="5" ready="1" reviewed="0">
+        <content id="physique-des-particules" uid="particle-physics" ready="1" reviewed="0">
             <title>Physique des particules</title>
             <image>modele_standard.jpg</image>
             <text>Le modèle standard...</text>
@@ -65,7 +65,7 @@ contents.xml
 ressources.xml
 
     <appendices>    
-        <appendix id="2">
+        <appendix id="equation-de-schrodinger" uid="schrodinger-equation">
             <title>Equation de Schrödinger</title>
             <text>\begin{equation}...\end{equation}</text>
             <linkwords>
