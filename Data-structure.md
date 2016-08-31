@@ -1,7 +1,7 @@
 Storage : data/*.xml
 
 **event**
-* id (integer)
+* id
 * date (year, integer)
 * content id (integer)
 * hidden (optional, 1 or 0, default=0)
@@ -14,7 +14,7 @@ events.xml
     </events>
 
 **content**
-* id (integer)
+* id
 * ready (integer)
 * reviewed (integer)
 * title (string)
